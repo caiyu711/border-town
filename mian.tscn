@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://cieicsmyyx6bg"]
+
+[ext_resource type="Script" uid="uid://cdvass2jk3ch7" path="res://tile_map_layer.gd" id="1_r2264"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_r2264"]
+load_path = "res://.godot/imported/tiles.png-20e12ed313f9b52ca4483ea23302e684.ctex"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3ps45"]
+texture = SubResource("CompressedTexture2D_r2264")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_umalr"]
+sources/2 = SubResource("TileSetAtlasSource_3ps45")
+
+[node name="mian" type="Node2D" unique_id=856896197]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=73568258]
+tile_set = SubResource("TileSet_umalr")
+script = ExtResource("1_r2264")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1020788506]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=83296278]
+offset_left = 5.0
+offset_top = 5.0
+offset_right = 63.0
+offset_bottom = 56.0
+text = "木材：0
+石料：0"
